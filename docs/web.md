@@ -1,5 +1,7 @@
 # ReqTide 网页工作区
 
+[返回 ReqTide 用户使用指南](USER_GUIDE.md)
+
 > [ReqTide 使用说明](../README.md)
 >
 > 启动后打开终端显示的地址。示例环境仅可访问内置服务的 `/demo/` 路径。

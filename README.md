@@ -1,5 +1,7 @@
 # ReqTide · HTTP 接口调试
 
+**[用户使用指南](docs/USER_GUIDE.md)** · [找出返回成功但内容不对的请求](docs/USER_GUIDE.md#找出返回成功但内容不对的请求) · [常见问题](docs/USER_GUIDE.md#常见问题排查)
+
 导入 cURL 或接口文档，串联请求，用状态码和 JSON 字段验证结果。
 
 ![ReqTide 界面](docs/preview.png)
